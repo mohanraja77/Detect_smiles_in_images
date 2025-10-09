@@ -15,8 +15,8 @@ warnings.filterwarnings('ignore', category=UserWarning, module='streamlit')
 # Load pre-trained logistic regression model and scaler
 @st.cache_resource
 def load_model():
-    model = joblib.load(r"C:\Users\mohan\OneDrive\Desktop\image\image\smile_stalker.pkl")
-    scaler = joblib.load(r"C:\Users\mohan\OneDrive\Desktop\image\image\scaler.pkl")
+    model = joblib.load("C:\\Users\\mohan\\OneDrive\\Desktop\\image\\image\\smile_stalker.pkl")
+    scaler = joblib.load("C:\\Users\\mohan\\OneDrive\\Desktop\\image\\image\\scaler.pkl")
     return model, scaler
 
 model, scaler = load_model()
